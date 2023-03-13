@@ -1,0 +1,3 @@
+# Service - IDataService
+Here we'll describe all functionalities of DataService component
+...
